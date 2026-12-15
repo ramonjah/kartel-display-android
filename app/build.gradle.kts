@@ -32,8 +32,8 @@ android {
         applicationId = "com.kartel.display"
         minSdk = 28 // Android TV boxes в реальном парке редко ниже Android 9
         targetSdk = 35
-        versionCode = 7
-        versionName = "1.1.3"
+        versionCode = 8
+        versionName = "1.1.4"
     }
 
     signingConfigs {
@@ -132,4 +132,8 @@ dependencies {
 
     // Device token — Android Keystore-backed, не plaintext (§16 security).
     implementation("androidx.security:security-crypto:1.1.0-alpha06")
+
+    testImplementation("junit:junit:4.13.2")
+    testImplementation("io.mockk:mockk:1.13.12")
+    testImplementation("org.jetbrains.kotlinx:kotlinx-coroutines-test:1.8.1")
 }
